@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-06-15T18:41:52.523Z",
+  "updatedAt": "2026-06-15T19:28:08.990Z",
   "missions": [
     {
       "id": "session:1a7178df-a0e5-40e7-b25f-9ecfec2c163f:none",
@@ -7,7 +7,7 @@
       "name": "none",
       "objective": "Session mission",
       "createdAt": "2026-06-15T18:17:56.769Z",
-      "updatedAt": "2026-06-15T18:41:52.523Z",
+      "updatedAt": "2026-06-15T19:28:08.990Z",
       "status": "done",
       "workerCount": 1,
       "taskCounts": {
@@ -27,7 +27,7 @@
           "currentStep": null,
           "latestUpdate": "completed",
           "completedSummary": null,
-          "updatedAt": "2026-06-15T18:41:52.523Z"
+          "updatedAt": "2026-06-15T19:28:08.990Z"
         }
       ],
       "timeline": [
@@ -118,6 +118,150 @@
           "agent": "Explore:a521e9f",
           "detail": "completed",
           "sourceKey": "session-stop:a1d1b5466d92144c8"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:23:55.122Z",
+          "at": "2026-06-15T19:23:55.122Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:25:02.980Z",
+          "at": "2026-06-15T19:25:02.980Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:25:23.427Z",
+          "at": "2026-06-15T19:25:23.427Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:25:46.876Z",
+          "at": "2026-06-15T19:25:46.876Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:26:04.635Z",
+          "at": "2026-06-15T19:26:04.635Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:26:17.690Z",
+          "at": "2026-06-15T19:26:17.690Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:26:26.404Z",
+          "at": "2026-06-15T19:26:26.404Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:26:36.222Z",
+          "at": "2026-06-15T19:26:36.222Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a20836bbc07786e33:2026-06-15T19:26:58.542Z",
+          "at": "2026-06-15T19:26:58.542Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a20836bbc07786e33"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:27:04.499Z",
+          "at": "2026-06-15T19:27:04.499Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:27:14.436Z",
+          "at": "2026-06-15T19:27:14.436Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:27:22.723Z",
+          "at": "2026-06-15T19:27:22.723Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:27:29.522Z",
+          "at": "2026-06-15T19:27:29.522Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:27:36.991Z",
+          "at": "2026-06-15T19:27:36.991Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:27:43.416Z",
+          "at": "2026-06-15T19:27:43.416Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:27:52.010Z",
+          "at": "2026-06-15T19:27:52.010Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:28:00.485Z",
+          "at": "2026-06-15T19:28:00.485Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
+        },
+        {
+          "id": "session-stop:a089b6e2c972b8ef6:2026-06-15T19:28:08.990Z",
+          "at": "2026-06-15T19:28:08.990Z",
+          "kind": "completion",
+          "agent": "Explore:a521e9f",
+          "detail": "completed",
+          "sourceKey": "session-stop:a089b6e2c972b8ef6"
         }
       ]
     }

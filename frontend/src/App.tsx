@@ -101,7 +101,7 @@ function AuthScreen({ onAuthed }: { onAuthed: () => void }) {
         alignItems: 'center',
         justifyContent: 'center',
         padding: 24,
-        background: 'linear-gradient(135deg, #eef2ff 0%, #e0f2fe 100%)',
+        background: '#eef2ff',
       }}
     >
       <div
